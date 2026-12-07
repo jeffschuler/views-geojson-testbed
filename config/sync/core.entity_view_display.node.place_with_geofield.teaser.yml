@@ -1,0 +1,32 @@
+uuid: 04ec8e4c-5918-401e-b21f-55ad0edb961e
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.place_with_geofield.body
+    - field.field.node.place_with_geofield.field_geofield
+    - node.type.place_with_geofield
+  module:
+    - text
+    - user
+id: node.place_with_geofield.teaser
+targetEntityType: node
+bundle: place_with_geofield
+mode: teaser
+content:
+  body:
+    type: text_summary_or_trimmed
+    label: hidden
+    settings:
+      trim_length: 600
+    third_party_settings: {  }
+    weight: 101
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  field_geofield: true

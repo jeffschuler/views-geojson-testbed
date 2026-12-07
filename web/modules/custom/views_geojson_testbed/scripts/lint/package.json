@@ -1,0 +1,7 @@
+{
+  "private": true,
+  "description": "cspell for lint.sh, at the version current Drupal core uses (core/package.json on 11.4.x).",
+  "devDependencies": {
+    "cspell": "^9.8.0"
+  }
+}

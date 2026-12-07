@@ -1,0 +1,23 @@
+uuid: 9e4d9a56-0151-4ab5-8f2d-1d5657d490a3
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.body
+    - node.type.place_with_geofield
+  module:
+    - text
+id: node.place_with_geofield.body
+field_name: body
+entity_type: node
+bundle: place_with_geofield
+label: Body
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  display_summary: true
+  required_summary: false
+field_type: text_with_summary

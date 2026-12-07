@@ -1,0 +1,11 @@
+uuid: d384291a-073f-4fec-88d3-ef1598ba0f37
+langcode: en
+status: true
+dependencies: {  }
+name: 'WKT place'
+type: wkt_place
+description: null
+help: null
+new_revision: true
+preview_mode: 1
+display_submitted: true

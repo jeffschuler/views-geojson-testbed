@@ -1,0 +1,23 @@
+uuid: 0fc8056e-232f-4432-9e60-83d475157c2a
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_longitude
+    - node.type.lat_lon_points
+id: node.lat_lon_points.field_longitude
+field_name: field_longitude
+entity_type: node
+bundle: lat_lon_points
+label: Longitude
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  min: -180.0
+  max: 180.0
+  prefix: ''
+  suffix: ''
+field_type: float

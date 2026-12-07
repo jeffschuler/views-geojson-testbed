@@ -1,0 +1,39 @@
+uuid: 49ad30b1-9510-4f97-91df-d067b17dc10d
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.place_with_geofield.body
+    - field.field.node.place_with_geofield.field_geofield
+    - node.type.place_with_geofield
+  module:
+    - geofield
+    - text
+    - user
+id: node.place_with_geofield.default
+targetEntityType: node
+bundle: place_with_geofield
+mode: default
+content:
+  body:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 101
+    region: content
+  field_geofield:
+    type: geofield_default
+    label: above
+    settings:
+      output_format: wkt
+      output_escape: true
+    third_party_settings: {  }
+    weight: 102
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden: {  }

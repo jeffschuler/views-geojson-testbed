@@ -1,0 +1,21 @@
+uuid: 66736679-567d-4c53-8310-f653013392f6
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_geolocation
+    - node.type.geolocation_place
+  module:
+    - geolocation
+id: node.geolocation_place.field_geolocation
+field_name: field_geolocation
+entity_type: node
+bundle: geolocation_place
+label: 'Geolocation place'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: geolocation

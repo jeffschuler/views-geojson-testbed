@@ -1,0 +1,18 @@
+uuid: 9ac06a19-0cc3-4400-aae3-031d5056aa63
+langcode: en
+status: true
+dependencies:
+  module:
+    - menu_ui
+third_party_settings:
+  menu_ui:
+    available_menus:
+      - main
+    parent: 'main:'
+name: 'Lat/Lon Points'
+type: lat_lon_points
+description: null
+help: null
+new_revision: true
+preview_mode: 1
+display_submitted: true

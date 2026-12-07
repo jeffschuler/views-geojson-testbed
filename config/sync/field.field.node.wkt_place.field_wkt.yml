@@ -1,0 +1,19 @@
+uuid: 60711027-c603-4038-905f-0bade3c448af
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_wkt
+    - node.type.wkt_place
+id: node.wkt_place.field_wkt
+field_name: field_wkt
+entity_type: node
+bundle: wkt_place
+label: 'WKT place'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

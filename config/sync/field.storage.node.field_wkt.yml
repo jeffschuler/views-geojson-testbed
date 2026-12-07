@@ -1,0 +1,21 @@
+uuid: 46ef6651-1df6-404b-82d6-e315d8a73d56
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+id: node.field_wkt
+field_name: field_wkt
+entity_type: node
+type: string
+settings:
+  max_length: 255
+  case_sensitive: false
+  is_ascii: false
+module: core
+locked: false
+cardinality: -1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

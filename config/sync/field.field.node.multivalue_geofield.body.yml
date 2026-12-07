@@ -1,0 +1,24 @@
+uuid: 36ea4f73-88d1-4292-8a78-3e2590eaf04d
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.body
+    - node.type.multivalue_geofield
+  module:
+    - text
+id: node.multivalue_geofield.body
+field_name: body
+entity_type: node
+bundle: multivalue_geofield
+label: Body
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  display_summary: true
+  required_summary: false
+  allowed_formats: {  }
+field_type: text_with_summary

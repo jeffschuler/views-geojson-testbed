@@ -1,0 +1,15 @@
+# Copied from the drupal.org GitLab templates' assets/phpstan.neon, which CI
+# uses when a project has no PHPStan config. The baseline include is removed.
+parameters:
+    level: 0
+    fileExtensions:
+        - php
+        - module
+        - inc
+        - install
+        - theme
+        - profile
+    reportUnmatchedIgnoredErrors: false
+    ignoreErrors:
+        # new static() is a best practice in Drupal, so we cannot fix that.
+        - "#^Unsafe usage of new static#"

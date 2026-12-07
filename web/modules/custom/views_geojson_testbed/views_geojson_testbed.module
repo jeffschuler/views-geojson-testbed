@@ -1,0 +1,42 @@
+<?php
+
+/**
+ * @file
+ * Hooks that scripts/harness.php switches on through $GLOBALS.
+ */
+
+use Drupal\Core\Access\AccessResult;
+use Drupal\Core\Field\FieldDefinitionInterface;
+use Drupal\Core\Field\FieldItemListInterface;
+use Drupal\Core\Session\AccountInterface;
+use Drupal\views\ViewExecutable;
+
+/**
+ * Implements hook_entity_field_access().
+ */
+function views_geojson_testbed_entity_field_access($operation, FieldDefinitionInterface $field_definition, AccountInterface $account, ?FieldItemListInterface $items = NULL) {
+  if ($operation === 'view' && in_array($field_definition->getName(), $GLOBALS['vgj_deny'] ?? [], TRUE)) {
+    return AccessResult::forbidden();
+  }
+  return AccessResult::neutral();
+}
+
+/**
+ * Implements hook_geojson_view_alter().
+ */
+function views_geojson_testbed_geojson_view_alter(array &$features, ViewExecutable $view) {
+  if (!empty($GLOBALS['vgj_alter'])) {
+    ($GLOBALS['vgj_alter'])($features);
+  }
+}
+
+/**
+ * Implements hook_views_data_alter().
+ */
+function views_geojson_testbed_views_data_alter(array &$data) {
+  $data['views']['vgj_row_index'] = [
+    'title' => 'Row index probe',
+    'help' => 'Outputs view->row_index at render time.',
+    'field' => ['id' => 'vgj_row_index'],
+  ];
+}

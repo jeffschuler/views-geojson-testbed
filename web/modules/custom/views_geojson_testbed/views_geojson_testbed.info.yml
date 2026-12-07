@@ -1,0 +1,8 @@
+name: 'Views GeoJSON testbed'
+type: module
+description: 'Test helpers for Views GeoJSON. Keep disabled except during a test run.'
+core_version_requirement: ^10
+package: Testing
+dependencies:
+  - drupal:views
+  - views_geojson:views_geojson

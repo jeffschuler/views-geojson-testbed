@@ -1,0 +1,21 @@
+uuid: 354df2cb-237e-4df0-8cb1-5ba10ccc831b
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_multigeofield
+    - node.type.multivalue_geofield
+  module:
+    - geofield
+id: node.multivalue_geofield.field_multigeofield
+field_name: field_multigeofield
+entity_type: node
+bundle: multivalue_geofield
+label: Multigeofield
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: geofield
